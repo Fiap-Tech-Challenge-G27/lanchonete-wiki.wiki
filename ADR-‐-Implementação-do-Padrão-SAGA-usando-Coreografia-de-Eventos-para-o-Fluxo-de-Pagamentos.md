@@ -1,5 +1,5 @@
 ### Contexto
-No sistema de pedidos e pagamentos de um estabelecimento de alimentação, os clientes fazem pedidos através de uma interface, escolhem os itens, acompanham o status de preparação e efetuam pagamentos via QRCode do Mercado Pago. O sistema é composto por diversos microsserviços, incluindo serviços de pedidos, pagamento e acompanhamento.
+No sistema de pedidos e pagamentos de um estabelecimento de alimentação, os clientes fazem pedidos através de uma interface, escolhem os itens, acompanham o status de preparação e efetuam pagamentos via gateway de pagamentos. O sistema é composto por diversos microsserviços, incluindo serviços de pedidos, pagamento e acompanhamento.
 
 Para garantir a consistência dos dados e a integridade das transações distribuídas, é necessário adotar uma abordagem que coordene as ações desses serviços de forma eficaz.
 
