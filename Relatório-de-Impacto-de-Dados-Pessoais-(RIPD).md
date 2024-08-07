@@ -6,7 +6,7 @@ Os dados pessoais coletados e processados incluem:
 - Nome
 - E-mail
 - CPF (opcional)
-- Dados de pagamento (via Mercado Pago)
+- Dados de pagamento (via gateway de pagamentos)
 
 ## Análise de Necessidade e Proporcionalidade
 ### Necessidade
