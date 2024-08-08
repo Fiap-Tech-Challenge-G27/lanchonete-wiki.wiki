@@ -42,3 +42,10 @@ Implementar o padrão SAGA usando coreografia de eventos para coordenar as trans
 
 ### Decisão Final
 Implementar o padrão SAGA usando coreografia de eventos entre os microsserviços para coordenar as transações distribuídas no fluxo de pedidos e pagamentos. Esta abordagem promove desacoplamento, escalabilidade e resiliência, garantindo a consistência eventual dos dados e a integridade das transações.
+
+---
+### Fluxo de pagamento - Sucesso
+![](https://github.com/Fiap-Tech-Challenge-G27/lanchonete-wiki/blob/main/Fluxo%20de%20pagamento-Fluxo%20de%20pagamento%20-%20Sucesso.drawio.png?raw=true)
+
+### Fluxo de pagamento - Falha
+![](https://github.com/Fiap-Tech-Challenge-G27/lanchonete-wiki/blob/main/Fluxo%20de%20pagamento-Fluxo%20de%20pagamento%20-%20Falha.drawio.png?raw=true)
