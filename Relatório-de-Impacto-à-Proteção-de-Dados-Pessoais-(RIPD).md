@@ -5,7 +5,7 @@
 **Encarregado de Proteção de Dados:** Data Protection Officer
 
 ### Contexto
-O sistema de pedidos e pagamentos do Estabelecimento de Alimentação XYZ permite que os clientes façam pedidos através de uma interface, escolham os itens, acompanhem o status de preparação e efetuem pagamentos via QRCode do Mercado Pago. Durante esse processo, dados pessoais dos clientes são coletados e processados.
+O sistema de pedidos e pagamentos do Estabelecimento de Alimentação XYZ permite que os clientes façam pedidos através de uma interface, escolham os itens, acompanhem o status de preparação e efetuem pagamentos via gateway de pagamentos. Durante esse processo, dados pessoais dos clientes são coletados e processados.
 
 ## Descrição do Tratamento de Dados Pessoais
 
@@ -13,9 +13,11 @@ O sistema de pedidos e pagamentos do Estabelecimento de Alimentação XYZ permit
 - **Dados de Identificação:**
   - Nome
   - E-mail
-  - CPF (opcional)
+  - Endereço
+  - Telefone
+  - CPF
 - **Dados de Pagamento:**
-  - Informações de transação via Mercado Pago
+  - Informações de transação via gateway de pagamentos
 
 ### Finalidade do Tratamento
 - **Identificação e Autenticação:**
