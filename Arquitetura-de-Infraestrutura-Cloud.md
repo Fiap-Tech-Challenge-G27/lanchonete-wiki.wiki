@@ -1,4 +1,4 @@
-## Desenho de arquirtura
+## Desenho de Arquitetura
 ![](https://github.com/Fiap-Tech-Challenge-G27/lanchonete-wiki/blob/main/Fluxo%20de%20pagamento-Infra.drawio.png?raw=true)
 
 ## Componentes de Arquitetura
